@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Download TikTok Tanpa Watermark HD, IG & YouTube MP3 MP4 Gratis</title>
+
+<meta name="description" content="Download TikTok tanpa watermark HD, Instagram reels, YouTube MP3 dan MP4 gratis tanpa aplikasi. Cepat dan mudah.">
+<meta name="keywords" content="download tiktok tanpa watermark, instagram downloader, youtube mp3, youtube mp4 gratis">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yourdomain.com">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Downloader TikTok IG YouTube Gratis">
+<meta property="og:description" content="Download video tanpa watermark & MP3 MP4 gratis">
+<meta property="og:type" content="website">
+
+<!-- Schema -->
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebApplication",
+ "name":"All Downloader",
+ "url":"https://yourdomain.com",
+ "applicationCategory":"MultimediaApplication",
+ "operatingSystem":"All",
+ "offers":{"@type":"Offer","price":"0"}
+}
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif;}
+
+body{
+    color:white;
+    min-height:100vh;
+    background: radial-gradient(circle,#0d1b2a,#000);
+    overflow-x:hidden;
+}
+
+/* ⭐ STAR BACKGROUND */
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:0;
+    pointer-events:none;
+    background-image:
+    radial-gradient(2px 2px at 20px 30px,white,transparent),
+    radial-gradient(2px 2px at 200px 150px,white,transparent),
+    radial-gradient(2px 2px at 400px 80px,white,transparent);
+    animation:starsMove 60s linear infinite;
+}
+
+@keyframes starsMove{
+from{transform:translateY(0);}
+to{transform:translateY(-1000px);}
+}
+
+/* UI */
+header,.menu,.page{position:relative;z-index:1;}
+
+header{text-align:center;padding:20px;font-size:20px;}
+
+.menu{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+padding:15px;
+}
+
+.btn{
+padding:20px;
+background:#111;
+border-radius:15px;
+text-align:center;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{transform:scale(1.05);}
+
+.page{display:none;padding:15px;}
+.active{display:block;}
+
+input,button{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+}
+
+input{background:#111;color:white;}
+button{background:#00ffe0;color:black;font-weight:bold;cursor:pointer;}
+
+.card{
+margin-top:15px;
+padding:15px;
+background:#111;
+border-radius:15px;
+}
+
+.card img,.card video{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+
+.download{
+display:block;
+margin-top:10px;
+padding:10px;
+background:#00ffe0;
+color:black;
+text-align:center;
+border-radius:10px;
+text-decoration:none;
+}
+
+.back{text-align:center;margin-top:10px;color:#00ffe0;cursor:pointer;}
+.credit{text-align:center;margin-top:20px;font-size:12px;opacity:0.6;}
+.loading{text-align:center;margin-top:10px;}
+</style>
+
+</head>
+<body>
+
+<div class="stars"></div>
+
+<header>ALL DOWNLOADER ⚡</header>
+
+<!-- SEO hidden -->
+<h1 style="display:none;">Download TikTok tanpa watermark, Instagram, YouTube MP3 MP4 gratis</h1>
+
+<div id="menu" class="menu">
+<div class="btn" onclick="openPage('ttPage')"><i class="fa-brands fa-tiktok"></i> TikTok</div>
+<div class="btn" onclick="openPage('igPage')"><i class="fa-brands fa-instagram"></i> Instagram</div>
+<div class="btn" onclick="openPage('yt4Page')"><i class="fa-brands fa-youtube"></i> YT MP4</div>
+<div class="btn" onclick="openPage('yt3Page')"><i class="fa-solid fa-music"></i> YT MP3</div>
+</div>
+
+<!-- TikTok -->
+<div id="ttPage" class="page">
+<input id="ttInput" placeholder="Link TikTok">
+<button onclick="downloadTT()">Download</button>
+<div id="ttRes"></div>
+<div class="back" onclick="back()">Kembali</div>
+</div>
+
+<!-- IG -->
+<div id="igPage" class="page">
+<input id="igInput" placeholder="Link Instagram">
+<button onclick="downloadIG()">Download</button>
+<div id="igRes"></div>
+<div class="back" onclick="back()">Kembali</div>
+</div>
+
+<!-- YT MP4 -->
+<div id="yt4Page" class="page">
+<input id="yt4Input" placeholder="Link YouTube">
+<button onclick="downloadYT4()">Download</button>
+<div id="yt4Res"></div>
+<div class="back" onclick="back()">Kembali</div>
+</div>
+
+<!-- YT MP3 -->
+<div id="yt3Page" class="page">
+<input id="yt3Input" placeholder="Link YouTube">
+<button onclick="downloadYT3()">Download</button>
+<div id="yt3Res"></div>
+<div class="back" onclick="back()">Kembali</div>
+</div>
+
+<div class="credit">Crafted by Bramz ⚡</div>
+
+<script>
+const menu=document.getElementById("menu");
+
+function openPage(id){
+menu.style.display="none";
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+}
+
+function back(){
+menu.style.display="grid";
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+}
+
+function getYTID(url){
+let m=url.match(/(?:v=|youtu.be\/|shorts\/)([^&?/]+)/);
+return m?m[1]:null;
+}
+
+function showLoading(el){
+el.innerHTML='<div class="loading">Loading...</div>';
+}
+
+/* TikTok */
+async function downloadTT(){
+let url=document.getElementById("ttInput").value.trim();
+let el=document.getElementById("ttRes");
+if(!url)return alert("Masukkan link!");
+showLoading(el);
+
+try{
+let r=await fetch(`https://api.danzy.web.id/api/download/tiktok?url=${encodeURIComponent(url)}`);
+let d=await r.json();
+
+if(!d.status) throw "err";
+
+el.innerHTML=`<div class="card">
+<p>${d.data.title}</p>
+<video controls src="${d.data.links[0]}"></video>
+<a href="${d.data.links[0]}" class="download">Download</a>
+</div>`;
+}catch{
+el.innerHTML="Gagal ambil data ";
+}
+}
+
+/* IG */
+async function downloadIG(){
+let url=document.getElementById("igInput").value.trim();
+let el=document.getElementById("igRes");
+if(!url)return alert("Masukkan link!");
+showLoading(el);
+
+try{
+let r=await fetch(`https://api.danzy.web.id/api/download/instagram?url=${encodeURIComponent(url)}`);
+let d=await r.json();
+
+el.innerHTML=`<div class="card">
+<img src="${d.result.thumb}">
+<video controls src="${d.result.videos[0]}"></video>
+<a href="${d.result.videos[0]}" class="download">Download</a>
+</div>`;
+}catch{
+el.innerHTML="Gagal ambil data ";
+}
+}
+
+/* YT MP4 */
+async function downloadYT4(){
+let url=document.getElementById("yt4Input").value.trim();
+let el=document.getElementById("yt4Res");
+if(!url)return alert("Masukkan link!");
+
+let id=getYTID(url);
+if(!id)return alert("Link tidak valid");
+
+showLoading(el);
+
+try{
+let r=await fetch(`https://api.danzy.web.id/api/download/ytmp4?url=${encodeURIComponent(url)}`);
+let d=await r.json();
+
+el.innerHTML=`<div class="card">
+<img src="https://img.youtube.com/vi/${id}/hqdefault.jpg">
+<p>${d.result.title}</p>
+<a href="${d.result.downloads.video.url}" class="download">Download MP4</a>
+</div>`;
+}catch{
+el.innerHTML="Gagal ambil data ";
+}
+}
+
+/* YT MP3 */
+async function downloadYT3(){
+let url=document.getElementById("yt3Input").value.trim();
+let el=document.getElementById("yt3Res");
+if(!url)return alert("Masukkan link!");
+
+let id=getYTID(url);
+if(!id)return alert("Link tidak valid");
+
+showLoading(el);
+
+try{
+let r=await fetch(`https://api.danzy.web.id/api/download/ytmp3?url=${encodeURIComponent(url)}`);
+let d=await r.json();
+
+el.innerHTML=`<div class="card">
+<img src="https://img.youtube.com/vi/${id}/hqdefault.jpg">
+<p>${d.data.title}</p>
+<audio controls src="${d.data.downloadUrl}"></audio>
+<a href="${d.data.downloadUrl}" class="download">Download MP3</a>
+</div>`;
+}catch{
+el.innerHTML="Gagal ambil data ";
+}
+}
+</script>
+
+</body>
+</html>
